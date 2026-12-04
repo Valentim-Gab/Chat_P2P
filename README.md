@@ -87,7 +87,7 @@ Ou compile com Maven a partir de `sochat/`. Rode em duas ou mais máquinas da me
 - **Gabriel Valentim Xavier de Arruda**
 - **Eduardo Londero Vieira**
 
-Gabriel Valentim, desenvolvedor Fullstack, especialista em Frontend.
+Gabriel Valentim, desenvolvedor de software Full Stack e Tech Lead, com foco em Frontend.
 
 [![Portfólio](https://img.shields.io/badge/Portfólio-valentim.software-8B6CF0?style=flat-square)](https://valentim.software)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-valentim--gab-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/valentim-gab)

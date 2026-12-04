@@ -87,7 +87,7 @@ Or build with Maven from `sochat/`. Run it on two or more machines on the same n
 - **Gabriel Valentim Xavier de Arruda**
 - **Eduardo Londero Vieira**
 
-Gabriel Valentim, Fullstack developer specialized in Frontend.
+Gabriel Valentim, Full Stack software developer and Tech Lead, focused on Frontend.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-valentim.software-8B6CF0?style=flat-square)](https://valentim.software)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-valentim--gab-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/valentim-gab)
